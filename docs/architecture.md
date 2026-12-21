@@ -73,7 +73,7 @@
 
 Диаграмма отражает состав приложения, назначение программных модулей, внешние компоненты и взаимодействие с базой данных.
 
-Исходный файл: [architecture.md](`../diagrams/architecture.md`).
+Исходный файл: [architecture.md](../diagrams/architecture.md).
 
 ```mermaid
 flowchart TB
@@ -188,7 +188,7 @@ flowchart TB
 
 ### 5.2. Диаграмма последовательности
 
-Исходный файл:  [data-flow.md](`../diagrams/data-flow.md`).
+Исходный файл: [data-flow.md](../diagrams/data-flow.md).
 
 ```mermaid
 sequenceDiagram
