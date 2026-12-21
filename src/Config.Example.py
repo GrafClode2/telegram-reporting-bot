@@ -1,0 +1,6 @@
+TOKEN=''
+Login=''
+Pass=''
+SERVER=''
+DATABASE=''
+driver=''
